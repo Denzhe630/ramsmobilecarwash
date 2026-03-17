@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ram's Mobile Car Wash</title>
+  <style>
+    body { font-family: Arial; background: #001f3f; color: white; padding: 20px; }
+    h1 { color: #ff4136; }
+    .service { background: #0074D9; padding: 10px; margin: 10px 0; border-radius: 8px; }
+    .contact { margin-top: 20px; }
+    a { color: yellow; text-decoration: none; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Ram's Mobile Car Wash</h1>
+  <p>We come to you – affordable, professional car cleaning in Penina Park, Polokwane.</p>
+
+  <h2>Services</h2>
+  <div class="service">
+    <h3>Standard Wash</h3>
+    <p>Car: R100 | SUV: R120 | Double Cab: R150</p>
+  </div>
+  <div class="service">
+    <h3>Full House Wash</h3>
+    <p>Car: R150 | SUV: R200 | Single Cab: R230 | Double Cab: R300</p>
+  </div>
+
+  <div class="contact">
+    <h2>Contact Us</h2>
+    <p>📞 072 791 3258 | 067 369 4303</p>
+    <p>💬 WhatsApp: <a href="https://wa.me/27671790756" target="_blank">Click to Chat</a></p>
+    <p>✉️ Email: murendiramaadi@669gmail.com</p>
+  </div>
+</body>
+</html>
